@@ -1,0 +1,16 @@
+# Basic Count Queries:
+- "How many customers churned?"
+- "How many customers have phone service?"
+- "How many customers are senior citizens?"
+# Statistical Queries:
+- "What is the average monthly charges?"
+- "What is the average tenure of customers?"
+- "What is the average total charges?"
+# Group Analysis:
+- "What is the distribution of payment methods?"
+- "How many customers have each type of internet service?"
+- "What is the gender distribution of customers?"
+# Complex Queries:
+- "What percentage of customers with streaming TV have churned?"
+- "What is the average monthly charges for customers with tech support?"
+- "How many customers have both online security and online backup?"
