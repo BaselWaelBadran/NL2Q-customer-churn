@@ -98,8 +98,5 @@ The project uses a Jupyter notebook (`Customer_Churn_GPT.ipynb`) for model devel
 4. Push to the branch
 5. Create a Pull Request
 
-## License
-[Specify your license here]
-
-## Contact
-[Your contact information] 
+## Auther
+Basel Wael AI/ML Engineer
